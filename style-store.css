@@ -1,0 +1,210 @@
+body{
+background-image: url("images/bg3.jpg");
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-size: 100% 100%;
+background-color: rgb(94, 93, 93); 
+background-blend-mode: overlay;
+}
+
+#home{
+position: relative;
+width:80;
+left: 10%;
+transition: 0.8s ease-in-out;
+}
+
+#home:hover{
+transition: 0.5s ease-in-out;
+transform: scale(110%);
+}
+
+#store{
+width: 300px;
+height: 146px;
+position: relative;
+margin-right: 500px;
+margin-left: 700px;
+top: 50px;
+opacity: 0.9;
+transition: 0.8s ease-in-out;
+}
+
+#store:hover{
+transition: 0.5s ease-in-out;
+transform: scale(105%);
+}
+
+.nav{
+position: fixed;
+top: 0;
+left: 50%;
+transform: translate(-50%, -50%);
+transition: 0.5s ease-in-out;
+width: 100%;
+padding: 10px 20px;
+background: rgb(46, 45, 45);
+z-index: 5;
+opacity: 0;
+}
+
+.nav:hover{
+opacity: 1;
+transform: translate(-50%, 0%);
+transition: 0.5s ease-in-out;
+}
+
+.nav-wrapper{
+display: flex;
+justify-content: space-between;
+}
+
+.nav-bar{
+position: relative;
+right: 3%;
+opacity: 1;
+width: auto;
+height: auto;
+padding: 0;
+display: flex;
+flex-direction: row;    
+gap: 30px
+}
+
+.link{
+position: relative;
+color: black;
+font-size: 22px;
+transition: 0.5s ease-in ;
+top: 22%;
+right: 10%;
+font-family: "Comic Relief", system-ui;
+font-weight: 450;
+font-style: normal;
+color: rgb(120, 100, 190);
+}
+
+.link:hover{
+color: rgb(136,137,204);
+}
+
+li{
+list-style: none;
+}
+
+a{
+text-decoration: none;
+}
+
+table {
+position: relative;
+table-layout: auto;
+width: 1400px;
+height: 1300px;
+background-color: ;
+margin-left: 150px;
+margin-right: auto;
+margin-top: 100px;
+margin-bottom: 100px;
+border-collapse: collapse;
+border: 0px;
+}
+
+.cover{
+position: relative;
+left: 50px;
+height: 250px;
+border: 2px solid rgba(233,241,250,255);
+transition: 0.8s ease-in-out;
+}
+
+.cover:hover{
+transition: 0.5s ease-in-out;
+transform: scale(105%);
+}
+
+.covert{
+width: 350px;
+height: 300px;
+}
+
+.labelt{
+width: 300px;
+height: 100px;
+}
+
+.label1{
+font-family: "Coming Soon", cursive;
+font-weight: 600;
+font-style: normal;
+font-size: 26px;
+text-align: center;
+margin-bottom: 70px;
+color: rgb(136, 68, 153);
+transition: 0.5s ease-in-out;
+text-shadow: 1px 1px 1px black;
+}
+
+.label1:hover{
+color: rgb(136,137,204);
+transition: 0.5s ease-in-out;
+text-shadow: 1px 1px 10px rgb(187,101,136), -1px 1px 1px black;
+transform: scale(110%);
+}
+
+.label2{
+font-family: "Coming Soon", cursive;
+font-weight: 600;
+font-style: normal;
+font-size: 26px;
+text-align: center;
+margin-bottom: 70px;
+color: rgb(136, 68, 153);
+transition: 0.5s ease-in-out;
+text-shadow: 1px 1px 1px black;
+}
+
+.label2:hover{
+color: rgb(187,101,136);
+transition: 0.5s ease-in-out;
+text-shadow: 1px 1px 10px rgb(136,137,204), -1px 1px 1px black;
+transform: scale(110%);
+}
+
+.label3{
+font-family: "Coming Soon", cursive;
+font-weight: 600;
+font-style: normal;
+font-size: 26px;
+text-align: center;
+margin-bottom: 70px;
+color: rgb(136, 68, 153);
+transition: 0.5s ease-in-out;
+text-shadow: -1px 1px 1px black;
+}
+
+.label3:hover{
+color: rgb(228,168,202);
+transition: 0.5s ease-in-out;
+text-shadow: 1px 1px 10px rgb(204,170,135), 1px 1px 1px black;
+transform: scale(110%);
+}
+
+.label4{
+font-family: "Coming Soon", cursive;
+font-weight: 600;
+font-style: normal;
+font-size: 26px;
+text-align: center;
+margin-bottom: 70px;
+color: rgb(136, 68, 153);
+transition: 0.5s ease-in-out;
+text-shadow: -1px 1px 1px black;
+}
+
+.label4:hover{
+color: rgb(204,170,135);
+transition: 0.5s ease-in-out;
+text-shadow: 1px 1px 10px rgb(228,168,202), 1px 1px 1px black;
+transform: scale(110%);
+}
